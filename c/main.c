@@ -1,6 +1,6 @@
 
-#include "c/MNIST.h"
-#include "c/MLP.h"
+#include "MNIST.h"
+#include "MLP.h"
 
 #define TEST_IMAGES_PATH "./dataset/t10k-images.idx3-ubyte"
 #define TEST_LABELS_PATH "./dataset/t10k-labels.idx1-ubyte"
