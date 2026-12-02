@@ -1,0 +1,4 @@
+# This file records the segment order used by Manim.
+file 'file:/home/asura/projects/asura-mlkit/media/videos/480p15/partial_movie_files/Slope/8b1601945b3d00f0c23a1fea1c16e19757298bad9c0970d644ec42390ddc4795.mp4'
+file 'file:/home/asura/projects/asura-mlkit/media/videos/480p15/partial_movie_files/Slope/dd0c70773b83936c150d27b60e7a2e329334f9226e1e587dd8849763b604a72b.mp4'
+file 'file:/home/asura/projects/asura-mlkit/media/videos/480p15/partial_movie_files/Slope/b9e8817536bc71aec9164188c8b80139b40a6290e75dbca8ee85ec018c412309.mp4'
