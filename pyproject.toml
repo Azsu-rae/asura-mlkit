@@ -30,6 +30,7 @@ dependencies = [
     "opencv-python",
     "pillow",
     "sewar",
+    "mahotas",
 
     # PyTorch
     "torch",
