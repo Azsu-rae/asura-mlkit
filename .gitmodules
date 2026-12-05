@@ -1,3 +1,6 @@
 [submodule "c/dsa"]
 	path = c/dsa
 	url = git@github.com:Azsu-rae/asura-dsa
+[submodule "classes/RFVI/project"]
+	path = classes/RFVI/project
+	url = https://github.com/Azsu-rae/freeloader
