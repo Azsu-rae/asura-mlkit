@@ -42,6 +42,8 @@ dependencies = [
     # NLP
     "spacy",
     "nltk",
+    "transformers",
+    "sentence-transformers",
 
     # miscelaneous
     "tqdm",
