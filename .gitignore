@@ -18,6 +18,7 @@ pokemon_jpg
 *.egg-info
 *.mat
 *.jpg
+*.zip
 
 !nature.jpg
 
