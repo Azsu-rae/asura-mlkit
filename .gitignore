@@ -1,6 +1,24 @@
 
 # python stuff
 
+train_loveda
+test_loveda_images
+
+train_loveda.zip
+test_loveda_images.zip
+
+test_lr
+train_data
+
+test_nwpu_images
+test_nwpu_images.zip
+
+train_nwpu
+train_nwpu.zip
+
+test_lr.zip
+train_data.zip
+
 .venv
 __pycache__
 
